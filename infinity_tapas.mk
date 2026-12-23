@@ -10,11 +10,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from tapas device
 $(call inherit-product, device/xiaomi/tapas/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Infinity-X stuff.
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
+INFINITY_MAINTAINER := Gamehac_RA
+TARGET_HAS_UDFPS := false
+WITH_GAPPS := true
 
-PRODUCT_NAME := lineage_tapas
+PRODUCT_NAME := infinity_tapas
 PRODUCT_DEVICE := tapas
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
